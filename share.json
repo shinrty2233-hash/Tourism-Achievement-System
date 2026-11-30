@@ -3,7 +3,7 @@
   "profile": {
     "name": "恆"
   },
-  "exportedAt": "2026-10-30T10:24:01.433Z",
+  "exportedAt": "2026-11-30T07:52:36.038Z",
   "flights": [
     {
       "section_year": 2016,
@@ -1346,8 +1346,8 @@
       "airline": "星宇(ASM商)",
       "buff": "貴賓室",
       "leave": "",
-      "channel": "",
-      "swipe_date": "",
+      "channel": "哩程/匯豐無",
+      "swipe_date": "2027-11-30",
       "customFrame": {
         "label": "阿拉斯加大法",
         "color": "pink"
@@ -1359,9 +1359,9 @@
       "route": "TPE-OKA",
       "airline": "星宇(ASM商)",
       "buff": "貴賓室",
-      "leave": "",
-      "channel": "",
-      "swipe_date": "",
+      "leave": 0,
+      "channel": "哩程/匯豐無",
+      "swipe_date": "2026-11-30",
       "customFrame": {
         "label": "阿拉斯加大法",
         "color": "pink"
@@ -2287,7 +2287,7 @@
       "name": "【假日收割機】",
       "unlocked": false,
       "unlockDate": null,
-      "planned": false
+      "planned": true
     },
     {
       "id": "LEAVE_LOOPHOLE",
