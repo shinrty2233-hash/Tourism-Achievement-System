@@ -3,7 +3,7 @@
   "profile": {
     "name": "恆"
   },
-  "exportedAt": "2026-11-30T07:52:36.038Z",
+  "exportedAt": "2026-12-29T03:11:24.630Z",
   "flights": [
     {
       "section_year": 2016,
@@ -1223,20 +1223,20 @@
     },
     {
       "section_year": 2027,
-      "date": "2027-04-03",
-      "route": "TPE-",
-      "airline": "",
-      "buff": "",
-      "leave": 2,
-      "channel": "",
+      "date": "2027-04-02",
+      "route": "TPE-CRK",
+      "airline": "星宇",
+      "buff": "匯豐無貴",
+      "leave": 1,
+      "channel": "TRIP/匯豐無",
       "swipe_date": ""
     },
     {
       "section_year": 2027,
       "date": "2027-04-06",
-      "route": "-TPE",
-      "airline": "",
-      "buff": "",
+      "route": "CRK-TPE",
+      "airline": "星宇",
+      "buff": "trip貴賓室鑽石",
       "leave": "",
       "channel": "",
       "swipe_date": ""
